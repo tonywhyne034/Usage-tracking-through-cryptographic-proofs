@@ -215,7 +215,6 @@
         (ok true)
     )
 )
-
 ;; Direct usage tracking with immediate proof verification
 (define-public (track-usage-with-proof
     (usage-amount uint)
