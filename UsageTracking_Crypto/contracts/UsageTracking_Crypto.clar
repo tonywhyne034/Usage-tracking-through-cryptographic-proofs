@@ -116,7 +116,6 @@
 )
 
 ;; Public functions
-
 ;; Step 1: Commit to usage data (commitment phase)
 (define-public (commit-usage (commitment-hash (buff 32)))
     (let (
