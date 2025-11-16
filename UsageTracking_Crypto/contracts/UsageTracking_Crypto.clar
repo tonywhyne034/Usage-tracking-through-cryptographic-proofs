@@ -43,7 +43,6 @@
     { user: principal }
     { counter: uint }
 )
-
 ;; Store verified usage totals per user
 (define-map user-usage-totals
     { user: principal }
