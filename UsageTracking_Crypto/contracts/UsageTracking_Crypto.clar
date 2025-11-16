@@ -275,7 +275,6 @@
         (ok new-counter)
     )
 )
-
 ;; Batch verification using Merkle root
 (define-public (submit-batch-merkle-root
     (batch-id uint)
