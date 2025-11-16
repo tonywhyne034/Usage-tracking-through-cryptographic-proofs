@@ -26,7 +26,6 @@
         revealed: bool
     }
 )
-
 ;; Store revealed usage data
 (define-map usage-records
     { user: principal, record-id: uint }
