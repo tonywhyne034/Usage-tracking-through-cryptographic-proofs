@@ -314,7 +314,6 @@
         (ok true)
     )
 )
-
 ;; Helper function for Merkle proof verification
 (define-private (compute-merkle-step (sibling (buff 32)) (current (buff 32)))
     (sha256 (concat current sibling))
