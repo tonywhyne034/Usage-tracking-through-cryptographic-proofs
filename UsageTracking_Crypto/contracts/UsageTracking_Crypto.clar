@@ -52,7 +52,6 @@
         last-update: uint
     }
 )
-
 ;; Merkle root for batch verification
 (define-map batch-merkle-roots
     { batch-id: uint }
